@@ -1,0 +1,2 @@
+# servidor-de-mine
+receba
